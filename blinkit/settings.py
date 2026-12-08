@@ -1,4 +1,5 @@
-"""
+
+"""""
 Django settings for blinkit project.
 """
 
@@ -24,7 +25,6 @@ SECRET_KEY = os.environ.get(
     "django-insecure-change-this-for-production"
 )
 
-# DEBUG is disabled by default on Render.
 DEBUG = (
     os.environ.get("DEBUG", "False").lower() == "true"
     or ("runserver" in sys.argv and "RENDER" not in os.environ)
@@ -182,12 +182,16 @@ USE_TZ = True
 
 
 # ==========================================
-# STATIC FILES
+# STATIC FILES CONFIGURATION
 # ==========================================
 
 STATIC_URL = "/static/"
 
 STATIC_ROOT = BASE_DIR / "staticfiles"
+
+STATICFILES_DIRS = [
+    BASE_DIR / "static",
+]
 
 STORAGES = {
     "default": {
@@ -202,7 +206,7 @@ STORAGES = {
 
 
 # ==========================================
-# MEDIA FILES
+# MEDIA FILES CONFIGURATION
 # ==========================================
 
 MEDIA_URL = "/media/"
@@ -214,7 +218,6 @@ MEDIA_ROOT = Path(
     )
 )
 
-# Enable media serving only when explicitly configured.
 SERVE_MEDIA_WITH_DJANGO = (
     os.environ.get(
         "SERVE_MEDIA_WITH_DJANGO",
@@ -256,6 +259,7 @@ CSRF_TRUSTED_ORIGINS = [
 ]
 
 if not DEBUG:
+
     SECURE_PROXY_SSL_HEADER = (
         "HTTP_X_FORWARDED_PROTO",
         "https",
