@@ -1,0 +1,229 @@
+[
+{
+  "model": "store.product",
+  "pk": 2,
+  "fields": {
+    "name": "Banana",
+    "category": "Fruits",
+    "price": "120.00",
+    "quantity": "60",
+    "image": "products/Banana.jpg"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 3,
+  "fields": {
+    "name": "Grapes",
+    "category": "Fruits",
+    "price": "60.00",
+    "quantity": "1kg",
+    "image": "products/grapes.jpg"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 4,
+  "fields": {
+    "name": "Apple",
+    "category": "Fruits",
+    "price": "150.00",
+    "quantity": "1 kg",
+    "image": "products/Apple.jpg"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 5,
+  "fields": {
+    "name": "Mango",
+    "category": "Fruits",
+    "price": "120.00",
+    "quantity": "1 kg",
+    "image": "products/Mango.jpg"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 6,
+  "fields": {
+    "name": "Biryani",
+    "category": "Food",
+    "price": "140.00",
+    "quantity": "500 grams",
+    "image": "products/Biryani1.jfif"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 7,
+  "fields": {
+    "name": "3shirts",
+    "category": "Fashion",
+    "price": "1200.00",
+    "quantity": "3 Shirts",
+    "image": "products/cambo.jfif"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 9,
+  "fields": {
+    "name": "Toor Dal",
+    "category": "Grocery",
+    "price": "125.00",
+    "quantity": "500 grams",
+    "image": "products/Toor_Dal_RPJbcqN.jfif"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 10,
+  "fields": {
+    "name": "Dolo-650",
+    "category": "Medicine",
+    "price": "30.00",
+    "quantity": "1 sheet",
+    "image": "products/DOL0026_1_1.webp"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 11,
+  "fields": {
+    "name": "black lines",
+    "category": "Fashion",
+    "price": "199.00",
+    "quantity": "1",
+    "image": "products/checkershirt.webp"
+  }
+},
+{
+  "model": "store.productvariant",
+  "pk": 1,
+  "fields": {
+    "product": 7,
+    "name": "S",
+    "price": "1200.00",
+    "stock": 101,
+    "is_active": true
+  }
+},
+{
+  "model": "store.productvariant",
+  "pk": 2,
+  "fields": {
+    "product": 7,
+    "name": "L",
+    "price": "1200.00",
+    "stock": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "store.productvariant",
+  "pk": 6,
+  "fields": {
+    "product": 9,
+    "name": "500 grams",
+    "price": "125.00",
+    "stock": 120,
+    "is_active": true
+  }
+},
+{
+  "model": "store.productvariant",
+  "pk": 7,
+  "fields": {
+    "product": 9,
+    "name": "1 KG",
+    "price": "250.00",
+    "stock": 120,
+    "is_active": true
+  }
+},
+{
+  "model": "store.productvariant",
+  "pk": 8,
+  "fields": {
+    "product": 9,
+    "name": "2 KG",
+    "price": "500.00",
+    "stock": 120,
+    "is_active": true
+  }
+},
+{
+  "model": "store.productvariant",
+  "pk": 9,
+  "fields": {
+    "product": 11,
+    "name": "black shirt",
+    "price": "199.00",
+    "stock": 20,
+    "is_active": true
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 1,
+  "fields": {
+    "product": 4,
+    "image": "products/Apple22.jpg"
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 2,
+  "fields": {
+    "product": 4,
+    "image": "products/apple3.jpg"
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 3,
+  "fields": {
+    "product": 6,
+    "image": "products/Biryani2.jfif"
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 5,
+  "fields": {
+    "product": 9,
+    "image": "products/Toor_Dal_1_DJXU2Gc.jpg"
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 6,
+  "fields": {
+    "product": 10,
+    "image": "products/dolo2.jfif"
+  }
+},
+{
+  "model": "store.banner",
+  "pk": 8,
+  "fields": {
+    "title": "b3",
+    "category": "Fashon",
+    "image": "banners/b3.png",
+    "is_active": true,
+    "display_order": 1
+  }
+},
+{
+  "model": "store.banner",
+  "pk": 10,
+  "fields": {
+    "title": "f4",
+    "category": "Fashon",
+    "image": "banners/b4.jpeg",
+    "is_active": true,
+    "display_order": 1
+  }
+}
+]
